@@ -1,0 +1,2 @@
+## OVIP ERP kliensoldali módosítások
+Ezek a módosítások csakis a saját ügyvitelünk felgyorsítása érdekében születtek. Esetleg inspirációul szolgálhatnak más OVIP-felhasználók saját módosításaihoz. A scriptek nem nyúlnak bele a szerveroldali részbe, csakis az adatok böngészőben való megjelenését módosítják. A scriptek futtatásához szükség van a Tampermonkey böngészőkiegészítőre, és a scripteket egyenként külön-külön hozzá kell adni, mert mindegyiknek más futási feltétele van.
