@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      1.2
 // @description  Címsor és OS értesítés ki-be kapcsolható jobb felső ikonnal
-// @match        https://etelmintatasak.hu/ugyfelszolgalat/scp/tickets.php*
+// @match        https://domainem.hu/osticket/scp/tickets.php*
 // @grant        none
 // ==/UserScript==
 
